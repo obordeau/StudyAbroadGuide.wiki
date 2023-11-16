@@ -2,7 +2,7 @@
 
 1. [What is the Study Abroad Guide?](#what-is-the-study-abroad-guide)
 2. [Features](#features)
-3. [What Universities do we currently cover?](#what-universities-do-we-currently-cover)
+3. [What universities do we currently cover?](#what-universities-do-we-currently-cover)
 
 
 # What is the Study Abroad Guide?
@@ -23,7 +23,7 @@ The Study Abroad Guide is an app catered to helping students who are looking to 
 - **Explore Study Abroad Programs:**
   Uncover other study abroad programs, broadening your options and understanding the diverse opportunities available.
 
-# What Universities do we currently cover?
+# What universities do we currently cover?
 - University Of Rhode Island
 - Boston College
 - Johnson & Wales University
