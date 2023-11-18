@@ -20,6 +20,83 @@ graph TD;
 
 ## Study Abroad Database Schema
 
+```mermaid
+classDiagram
+    class universitiesData {
+        >id
+    }
+    class id {
+        bestpart: string
+        index: string
+        localisation: string
+        >advices
+    }
+
+    class advices {
+        >food
+        >housing
+        >studentLife
+    }
+
+    class food {
+        >foodIndex
+    }
+
+    class housing {
+        >housingIndex
+    }
+
+    class studentLife {
+        >studentLifeIndex
+    }
+
+    class foodIndex {
+        advisorId: string
+        advisorName: string
+        description: string
+        id: string
+        title: string
+    }
+
+    class housingIndex {
+        advisorId: string
+        advisorName: string
+        description: string
+        id: string
+        title: string
+    }
+
+    class studentLifeIndex {
+        advisorId: string
+        advisorName: string
+        description: string
+        id: string
+        title: string
+    }
+    universitiesData <|-- id
+    id <|-- advices
+    advices <|-- food
+    advices <|-- housing
+    advices <|-- studentLife
+    food <|-- foodIndex
+    housing <|-- housingIndex
+    studentLife <|-- studentLifeIndex
+
+    class users {
+       >userId
+    }
+
+   class userId{
+       about: string
+       fullName: string
+       majorsAndMinors: string
+       origin: string
+       university: string
+   }
+
+   users <|-- userId
+```
+
 ## Behind Our App
 
 ## Cloud Functions
