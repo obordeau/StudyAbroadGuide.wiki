@@ -99,7 +99,27 @@ classDiagram
 
 ## Behind Our App
 
-### Screen && Supported Blocks:
+#### Loading Screen:
+
+#### Login Screen:
+
+#### Sign Up Screen:
+
+#### Profile Screen:
+
+#### University Screen:
+
+#### Info Screen:
+
+#### Advice Screen:
+
+#### Home Screen:
+
+
+
+
+
+
 
 
 ## Cloud Functions
