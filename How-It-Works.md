@@ -98,6 +98,18 @@ classDiagram
 ```
 
 ## Behind Our App
+1. [Loading Screen](#loading-screen)
+2. [Login Screen](#login-screen)
+3. [Sign Up Screen](#sign-up-screen)
+4. [Profile Screen](#profile-screen)
+5. [University Screen](#university-screen)
+6. [Info Screen](#info-screen)
+7. [Advice Screen](#advice-screen)
+8. [Home Screen](#home-screen)
+
+
+
+
 
 #### Loading Screen:
 
