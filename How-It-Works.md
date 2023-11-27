@@ -101,9 +101,9 @@ classDiagram
 
 #### Loading Screen:
 
-##### Complex Block:
+- ##### Complex Block:
 
-##### Cloud Function:
+- ##### Cloud Function:
 
 
 
@@ -111,9 +111,9 @@ classDiagram
 
 #### Login Screen:
 
-##### Complex Block:
+- ##### Complex Block:
 
-##### Cloud Function:
+- ##### Cloud Function:
 
 
 
@@ -121,9 +121,9 @@ classDiagram
 
 #### Sign Up Screen:
 
-##### Complex Block:
+- ##### Complex Block:
 
-##### Cloud Function:
+- ##### Cloud Function:
 
 
 
@@ -132,9 +132,9 @@ classDiagram
 
 #### Profile Screen:
 
-##### Complex Block:
+- ##### Complex Block:
 
-##### Cloud Function:
+- ##### Cloud Function:
 
 
 
@@ -142,9 +142,9 @@ classDiagram
 
 #### University Screen:
 
-##### Complex Block:
+- ##### Complex Block:
 
-##### Cloud Function:
+- ##### Cloud Function:
 
 
 
@@ -152,9 +152,9 @@ classDiagram
 
 #### Info Screen:
 
-##### Complex Block:
+- ##### Complex Block:
 
-##### Cloud Function:
+- ##### Cloud Function:
 
 
 
@@ -163,9 +163,9 @@ classDiagram
 
 #### Advice Screen:
 
-##### Complex Block:
+- ##### Complex Block:
 
-##### Cloud Function:
+- ##### Cloud Function:
 
 
 
@@ -175,9 +175,9 @@ classDiagram
 
 #### Home Screen:
 
-##### Complex Block:
+- ##### Complex Block:
 
-##### Cloud Function:
+- ##### Cloud Function:
 
 
 
