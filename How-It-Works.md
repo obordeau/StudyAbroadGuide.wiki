@@ -101,20 +101,83 @@ classDiagram
 
 #### Loading Screen:
 
+##### Complex Block:
+
+##### Cloud Function:
+
+
+
+
+
 #### Login Screen:
+
+##### Complex Block:
+
+##### Cloud Function:
+
+
+
+
 
 #### Sign Up Screen:
 
+##### Complex Block:
+
+##### Cloud Function:
+
+
+
+
+
+
 #### Profile Screen:
+
+##### Complex Block:
+
+##### Cloud Function:
+
+
+
+
 
 #### University Screen:
 
+##### Complex Block:
+
+##### Cloud Function:
+
+
+
+
+
 #### Info Screen:
+
+##### Complex Block:
+
+##### Cloud Function:
+
+
+
+
+
 
 #### Advice Screen:
 
+##### Complex Block:
+
+##### Cloud Function:
+
+
+
+
+
+
+
 #### Home Screen:
 
+##### Complex Block:
+
+##### Cloud Function:
 
 
 
@@ -122,4 +185,4 @@ classDiagram
 
 
 
-## Cloud Functions
+
