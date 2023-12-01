@@ -113,29 +113,35 @@ classDiagram
 
 #### Loading Screen:
 
-- ##### Complex Block:
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loadingscreen.png]]  
+
 
 - ##### Cloud Function:
 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loadingscreenCloudfunc.png]]  
 
 
 
 
 #### Login Screen:
 
-- ##### Complex Block:
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loginscreen.png]]  
 
 - ##### Cloud Function:
 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loadingscreenCloudfunc.png]]  
 
 
 
 
 #### Sign Up Screen:
 
-- ##### Complex Block:
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/signup.png]]  
 
 - ##### Cloud Function:
+
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/signupscreenCloudfunc.png]]  
+
 
 
 
@@ -144,19 +150,27 @@ classDiagram
 
 #### Profile Screen:
 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/profilescreen.png]]  
+
 - ##### Complex Block:
+
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/complexblock1profile.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/complexblock2profile.png]]  
 
 - ##### Cloud Function:
 
-
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/profilescreenCloudfunc.png]]  
 
 
 
 #### University Screen:
 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/uniscreen.png]]  
+
 - ##### Complex Block:
 
-- ##### Cloud Function:
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/comblexblockUniScreen.png]]  
+
 
 
 
@@ -164,9 +178,12 @@ classDiagram
 
 #### Info Screen:
 
-- ##### Complex Block:
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/infoscreen.png]]  
 
 - ##### Cloud Function:
+
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/infoscreenCloudfunc.png]]  
+
 
 
 
@@ -175,10 +192,7 @@ classDiagram
 
 #### Advice Screen:
 
-- ##### Complex Block:
-
-- ##### Cloud Function:
-
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/advicescreen.png]]  
 
 
 
@@ -187,9 +201,12 @@ classDiagram
 
 #### Home Screen:
 
-- ##### Complex Block:
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/homescreen.png]]  
 
 - ##### Cloud Function:
+
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/homescreenCloudfunc.png]]  
+
 
 
 
