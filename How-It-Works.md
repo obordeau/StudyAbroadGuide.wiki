@@ -128,21 +128,28 @@ Specifically designed to sustain the loading screen for a minimum of three secon
 
 - **Cloud Function Integration:**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implemented to optimize block space on the home screen, enhancing overall performance.
-Exclusively &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tailored for use in the home screen environment, providing streamlined cloud-related functionalities.
-
-
-
-
-
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implemented to optimize block space on the home screen, enhancing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;overall performance.
+Exclusively tailored for use in the home screen  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;environment, providing streamlined cloud-related functionalities.
 
 
 
 **Cloud Function:**
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loadingscreenCloudfunc.png]]  
+
+**Integration of Cloud Function in Loading Screen:**
+
+One of the key functionalities embedded within our loading screen is the strategic integration of a cloud function block. This block serves a sole purpose in preparing essential data for the home screen. The cloud function, placed within the loading screen, is specifically designed to free up crucial block space on the home screen. By executing tasks related to data management and optimization during the loading phase, it ensures that the home screen operates with streamlined efficiency.
+
+**Dynamic University List:**
+
+The cloud function dynamically assembles a list by extracting university names from the database. This list becomes a dynamic and up-to-date repository of universities associated with our institution. The utilization of the cloud function ensures that the home screen is equipped with the latest and most accurate data, fostering a dynamic and responsive user experience.
+
+
+
+
+
+
 
 
 
