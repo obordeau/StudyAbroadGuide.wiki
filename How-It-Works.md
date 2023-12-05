@@ -111,7 +111,7 @@ classDiagram
 
 
 
-#### Loading Screen:
+### Loading Screen:
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loadingscreen.png]] 
 
@@ -121,17 +121,15 @@ Our loading screen is intentionally designed to be simple and user-friendly, foc
 
 **Key Components:**
 
-**Top Right Block:**
+- **Top Right Block:**
 
-This block is crucial for initiating the image loading process, ensuring a visually engaging experience for users.
-Specifically designed to sustain the loading screen for a minimum of three seconds, creating a seamless transition to the main content.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This block is crucial for initiating the image loading process, ensuring a visually engaging experience for &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;users.
+Specifically designed to sustain the loading screen for a minimum of three seconds, creating a &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;seamless transition to the main content.
 
-**Cloud Function Integration:**
+- **Cloud Function Integration:**
 
-Implemented to optimize block space on the home screen, enhancing overall performance.
-Exclusively tailored for use in the home screen environment, providing streamlined cloud-related functionalities.
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implemented to optimize block space on the home screen, enhancing overall performance.
+Exclusively &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tailored for use in the home screen environment, providing streamlined cloud-related functionalities.
 
 
 
@@ -140,7 +138,9 @@ Exclusively tailored for use in the home screen environment, providing streamlin
 
 
 
-- ##### Cloud Function:
+
+
+**Cloud Function:**
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loadingscreenCloudfunc.png]]  
 
