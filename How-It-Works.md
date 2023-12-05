@@ -193,7 +193,7 @@ Exclusively &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tailored for use in the home screen en
 
 - ##### Complex Block:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/comblexblockUniScreen.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/complexblockUniScreen.png]]  
 
 
 
