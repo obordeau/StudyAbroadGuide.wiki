@@ -123,13 +123,13 @@ Our loading screen is intentionally designed to be simple and user-friendly, foc
 
 - **Top Right Block:**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This block is crucial for initiating the image loading process, ensuring a visually engaging experience for &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;users.
-Specifically designed to sustain the loading screen for a minimum of three seconds, creating a &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;seamless transition to the main content.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This block is crucial for initiating the image loading process, ensuring a visually engaging experience for users.
+Specifically designed to sustain the loading screen for a minimum of three seconds, creating a seamless transition to the main content.
 
 - **Cloud Function Integration:**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implemented to optimize block space on the home screen, enhancing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;overall performance.
-Exclusively tailored for use in the home screen  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;environment, providing streamlined cloud-related functionalities.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implemented to optimize block space on the home screen, enhancing overall performance.
+Exclusively tailored for use in the home screen environment, providing streamlined cloud-related functionalities.
 
 
 
@@ -158,9 +158,14 @@ The cloud function dynamically assembles a list by extracting university names f
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loginscreen.png]]  
 
+**Login Screen Overview:**
+
+The login screen serves as the gateway for users to access their accounts, representing a critical interface that balances security and user-friendliness. It is meticulously designed to ensure a seamless and secure login experience for our users. In the event of forgotten passwords, the login screen provides a secure and user-friendly mechanism for password recovery or reset. This typically involves email verification to ensure account ownership. Once a user successfully logins into their account, our application stores that email and user ID into our session variables that we can use later on.
+
+
 - ##### Cloud Function:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loadingscreenCloudfunc.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loginscreenCloudfunc.png]]  
 
 
 
