@@ -160,14 +160,14 @@ The cloud function dynamically assembles a list by extracting university names f
 
 **Login Screen Overview:**
 
-The login screen serves as the gateway for users to access their accounts, representing a critical interface that balances security and user-friendliness. It is meticulously designed to ensure a seamless and secure login experience for our users. In the event of forgotten passwords, the login screen provides a secure and user-friendly mechanism for password recovery or reset. This typically involves email verification to ensure account ownership. Once a user successfully logins into their account, our application stores that email and user ID into our session variables that we can use later on.
+The login screen serves as the gateway for users to access their accounts, representing a critical interface that balances security and user-friendliness. It is meticulously designed to ensure a seamless and secure login experience for our users. In the event of forgotten passwords, the login screen provides a secure and user-friendly mechanism for password recovery or reset. This typically involves email verification to ensure account ownership. Once a user successfully logins into their account, our application stores that email and user ID into our session variables that we can use later on. If the user is a first time user then they will be redirected to their profile screen where they can add their information, if not they're not a first time user then they will be redirected to the home screen.
 
 
 - ##### Cloud Function:
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loginscreenCloudfunc.png]]  
 
-**Login Screen Cloud Function Overview:**
+**Login Screen Cloud Function:**
 
 Our user login functionality is seamlessly powered by Firebase Authentication, streamlining the login process and ensuring robust security measures. The cloud function associated with user login not only leverages Firebase's authentication capabilities but also incorporates additional features to enhance user experience.
 
@@ -198,12 +198,29 @@ In cases where users forget their passwords, the cloud function seamlessly trigg
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/signup.png]]  
 
+**Sign Up Screen Overview:**
+
+The sign up screen functions as the initial point of entry for users to create their accounts. It serves a way to deliver a smooth and secure onboarding experience for our users. In the event of any errors during the sign up process, informative feedback is provided to guide users seamlessly through the registration journey. To fortify account security, the sign up screen may implement Firebase Authentication's email verification process, adding an extra layer of confirmation for user registration. Upon successful creation of a new account, the user will be redirected to the login screen where they can login.
+
 - ##### Cloud Function:
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/signupscreenCloudfunc.png]]  
 
 
+**Firebase Integrated User Sign-Up Cloud Function:**
 
+Our user sign-up process is powered by a robust cloud function, seamlessly integrating with Firebase Authentication to ensure a secure and user-friendly experience. This cloud function not only capitalizes on Firebase's authentication capabilities but also introduces features to enhance the sign up process.
+
+**Key Features:**
+
+**Firebase Authentication Integration:**
+
+The cloud function seamlessly integrates with Firebase Authentication, utilizing its powerful features to securely handle user sign ups.
+Firebase ensures industry standard security measures during the creation of new user accounts.
+
+**Error Handling:**
+
+In the event of any sign up errors, the cloud function incorporates Firebase's error handling capabilities. This allows for clear and informative error messages to be relayed to the user interface, facilitating a smooth troubleshooting experience.
 
 
 
@@ -211,6 +228,8 @@ In cases where users forget their passwords, the cloud function seamlessly trigg
 #### Profile Screen:
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/profilescreen.png]]  
+
+
 
 - ##### Complex Block:
 
