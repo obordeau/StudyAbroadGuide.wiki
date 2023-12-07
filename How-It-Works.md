@@ -229,14 +229,19 @@ In the event of any sign up errors, the cloud function incorporates Firebase's e
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/profilescreen.png]]  
 
+**Profile Screen Overview:**
 
+The profile screen serves as a personalized hub for users to manage and showcase their individual information within our application. This crucial interface empowers users with the ability to both curate and modify details that reflect their identity, fostering a sense of individuality and engagement. Users can seamlessly input and edit various aspects of their profile, including their full name, the university they are attending, details about their academic pursuits such as majors or minors, their place of origin, and any additional personal information they wish to share.
 
 - ##### Complex Block:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/complexblock1profile.png]]  
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/complexblock2profile.png]]  
 
+
+
 - ##### Cloud Function:
+
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/complexblock1profile.png]]
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/profilescreenCloudfunc.png]]  
 
