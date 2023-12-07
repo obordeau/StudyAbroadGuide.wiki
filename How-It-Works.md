@@ -167,6 +167,30 @@ The login screen serves as the gateway for users to access their accounts, repre
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loginscreenCloudfunc.png]]  
 
+**Login Screen Cloud Function Overview:**
+
+Our user login functionality is seamlessly powered by Firebase Authentication, streamlining the login process and ensuring robust security measures. The cloud function associated with user login not only leverages Firebase's authentication capabilities but also incorporates additional features to enhance user experience.
+
+Key Features:
+
+**Firebase Authentication Integration:**
+
+The cloud function seamlessly integrates with Firebase Authentication, leveraging its powerful capabilities for secure user authentication.
+Firebase handles the majority of the authentication process, ensuring industry-standard security protocols are in place.
+
+**Error Handling:**
+
+In the event of any login errors, Firebase's error-catching mechanism is utilized within the cloud function. Detailed error messages can be relayed to the user interface, providing meaningful feedback for troubleshooting.
+
+**Remember Me Switch:**
+
+To enhance user convenience, a "Remember Me" switch is incorporated into the login interface. When activated, this feature allows users to remain logged in across sessions, eliminating the need for frequent manual logins.
+
+**Forgot Password Functionality:**
+
+In cases where users forget their passwords, the cloud function seamlessly triggers Firebase Authentication's reset password functionality. This initiates a secure process where users can reset their passwords through email verification or other secure methods.
+
+
 
 
 
