@@ -26,15 +26,17 @@ classDiagram
         >id
     }
     class id {
+        >advices
         bestpart: string
         index: string
         localisation: string
-        >advices
+        name: string
     }
 
     class advices {
         >food
         >housing
+        >previousStudent
         >studentLife
     }
 
@@ -44,6 +46,10 @@ classDiagram
 
     class housing {
         >housingIndex
+    }
+
+    class previousStudent {
+        >previousStudentIndex
     }
 
     class studentLife {
@@ -66,6 +72,14 @@ classDiagram
         title: string
     }
 
+    class previousStudentIndex {
+        advisorId: string
+        advisorName: string
+        description: string
+        id: string
+        title: string
+    }
+
     class studentLifeIndex {
         advisorId: string
         advisorName: string
@@ -77,9 +91,11 @@ classDiagram
     id <|-- advices
     advices <|-- food
     advices <|-- housing
+    advices <|-- previousStudent
     advices <|-- studentLife
     food <|-- foodIndex
     housing <|-- housingIndex
+    previousStudent <|-- previousStudentIndex
     studentLife <|-- studentLifeIndex
 
     class users {
@@ -113,6 +129,38 @@ classDiagram
    userId <|-- chats
    userId <|-- followed
    chats <|-- receivingUserid
+
+   class Chats{
+      >chatroom
+   }
+
+   class chatroom{
+      >roomkey
+   }
+
+   class roomkey{
+      >userID
+   }
+
+   class userID {
+      lastmessage: string
+      >messages
+   }
+
+   class messages{
+      >index
+   }
+
+   class index{
+      content: string
+      sentBy: string
+   }
+
+   Chats <|-- chatroom
+   chatroom <|-- roomkey
+   roomkey <|-- userID
+   userID <|-- messages
+   messages <|-- index
 ```
 
 ## Behind Our App
