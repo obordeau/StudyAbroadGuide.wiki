@@ -88,13 +88,31 @@ classDiagram
 
    class userId{
        about: string
+       >chats
+       >followed
        fullName: string
        majorsAndMinors: string
        origin: string
        university: string
    }
 
+   class chats{
+       >receivingUserid
+   }
+
+   class followed{
+       university: bool
+   }
+
+   class receivingUserid{
+       index: int
+   }
+
+
    users <|-- userId
+   userId <|-- chats
+   userId <|-- followed
+   chats <|-- receivingUserid
 ```
 
 ## Behind Our App
