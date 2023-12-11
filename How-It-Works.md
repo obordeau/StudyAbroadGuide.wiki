@@ -238,46 +238,18 @@ The profile screen serves as a personalized hub for users to manage and showcase
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/complexblock1profile.png]]
 
-This cloud function is for when the user is uploading their profile picture. This function handles if the user cancels the picture and decides to take another shot. This function also handles errors and those will be displayed to the user. Once the user successfully uploads their profile picture, that profile picture is sent to the database.
+Our profile picture upload function is designed to make it a breeze for users to personalize their profiles. You can easily retake your picture if you change your mind, and if anything goes wrong during the upload, we provide clear messages to guide you. Once you successfully upload your profile picture, it's securely saved in our database. This user-friendly process lets you take your time to get the perfect picture, adding a personal touch to your online presence. It's all about making your profile uniquely yours in our community.
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/profilescreenCloudfunc.png]]  
 
+Much like our profile image upload function, this cloud function plays a vital role in enhancing user profiles by efficiently handling the input of user information and securely storing it in our database.
 
 
 #### University Screen:
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/uniscreen.png]]  
 
-- ##### Complex Block:
-
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/complexblockUniScreen.png]]  
-
-
-
-
-
-
-#### Info Screen:
-
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/infoscreen.png]]  
-
-- ##### Cloud Function:
-
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/infoscreenCloudfunc.png]]  
-
-
-
-
-
-
-
-#### Advice Screen:
-
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/advicescreen.png]]  
-
-
-
-
+When a user is exploring universities from our home page and they select one of them to view more information about that university, this is the page they land on. A user can follow that university and also view all housing and food options along with what the student life is like and advices from previous students.
 
 
 #### Home Screen:
@@ -288,6 +260,8 @@ This cloud function is for when the user is uploading their profile picture. Thi
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/homescreenCloudfunc.png]]  
 
+
+Our home screen is where users can explore universities that we cover and just giving them a little insight. This cloud function is what enables users to be able to search universities and those are pulled from our database. 
 
 
 
