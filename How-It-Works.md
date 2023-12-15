@@ -172,11 +172,11 @@ classDiagram
 6. [University Screen](#university-screen)
 7. [Info Screen](#info-screen)
 8. [Advice Screen](#advice-screen)
-9. [Profile Screen]()
-10. [Chat Screen]()
-11. [Chat Inbox Screen]()
-12. [Profile Settings Screen]()
-13. [Followed Universities Screen]()
+9. [Profile Info Screen](#profile-info-screen)
+10. [Chat Screen](#chat-screen)
+11. [Chat Inbox Screen](#chat-inbox-screen)
+12. [Profile Settings Screen](#profile-settings-screen)
+13. [Followed Universities Screen](#followed-universities-screen)
 
 
 
@@ -304,41 +304,48 @@ The profile screen serves as a personalized hub for users to manage and showcase
 
 Our profile picture upload function is designed to make it a breeze for users to personalize their profiles. You can easily retake your picture if you change your mind, and if anything goes wrong during the upload, we provide clear messages to guide you. Once you successfully upload your profile picture, it's securely saved in our database. This user-friendly process lets you take your time to get the perfect picture, adding a personal touch to your online presence. It's all about making your profile uniquely yours in our community.
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa9.png]]  
+ 
 
 Much like our profile image upload function, this cloud function plays a vital role in enhancing user profiles by efficiently handling the input of user information and securely storing it in our database.
 
+#### Home Screen:
 
-#### University Screen:
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa9.png]]
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa10.png]]  
 
-When a user is exploring universities from our home page and they select one of them to view more information about that university, this is the page they land on. A user can follow that university and also view all housing and food options along with what the student life is like and advices from previous students.
-
-
-#### Home Screen:
-
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa11.png]]  
-
-- ##### Cloud Function:
-
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa12.png]]  
+- ##### Cloud Function: 
 
 
 Our home screen is where users can explore universities that we cover and just giving them a little insight. This cloud function is what enables users to be able to search universities and those are pulled from our database. 
 
 
+#### University Screen:
+ 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa11.png]]
 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa12.png]] 
+
+When a user is exploring universities from our home page and they select one of them to view more information about that university, this is the page they land on. A user can follow that university and also view all housing and food options along with what the student life is like and advices from previous students.
+
+#### Info Screen
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa13.png]]  
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa14.png]]  
+
+#### Advice Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa15.png]]  
+#### Profile Info Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa16.png]]  
+#### Chat Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa17.png]]  
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa18.png]]  
+#### Chat Inbox Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa19.png]]  
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa20.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa20.png]] 
+#### Profile Settings Screen 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa21.png]]  
+#### Followed Universities Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa22.png]]  
 
 
