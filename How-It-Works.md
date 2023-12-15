@@ -179,7 +179,7 @@ classDiagram
 
 ### Loading Screen:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loadingscreen.png]] 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa1.png]] 
 
 **Loading Screen Overview:**
 
@@ -201,7 +201,7 @@ Exclusively tailored for use in the home screen environment, providing streamlin
 
 **Cloud Function:**
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loadingscreenCloudfunc.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa2.png]]  
 
 **Integration of Cloud Function in Loading Screen:**
 
@@ -222,7 +222,7 @@ The cloud function dynamically assembles a list by extracting university names f
 
 #### Login Screen:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loginscreen.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa3.png]]  
 
 **Login Screen Overview:**
 
@@ -231,7 +231,7 @@ The login screen serves as the gateway for users to access their accounts, repre
 
 - ##### Cloud Function:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/loginscreenCloudfunc.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa4.png]]  
 
 **Login Screen Cloud Function:**
 
@@ -262,7 +262,7 @@ In cases where users forget their passwords, the cloud function seamlessly trigg
 
 #### Sign Up Screen:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/signup.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa5.png]]  
 
 **Sign Up Screen Overview:**
 
@@ -270,7 +270,7 @@ The sign up screen functions as the initial point of entry for users to create t
 
 - ##### Cloud Function:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/signupscreenCloudfunc.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa6.png]]  
 
 
 **Firebase Integrated User Sign-Up Cloud Function:**
@@ -293,7 +293,7 @@ In the event of any sign up errors, the cloud function incorporates Firebase's e
 
 #### Profile Screen:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/profilescreen.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa7.png]]  
 
 **Profile Screen Overview:**
 
@@ -302,29 +302,29 @@ The profile screen serves as a personalized hub for users to manage and showcase
 
 - ##### Cloud Functions:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/complexblock1profile.png]]
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa8.png]]
 
 Our profile picture upload function is designed to make it a breeze for users to personalize their profiles. You can easily retake your picture if you change your mind, and if anything goes wrong during the upload, we provide clear messages to guide you. Once you successfully upload your profile picture, it's securely saved in our database. This user-friendly process lets you take your time to get the perfect picture, adding a personal touch to your online presence. It's all about making your profile uniquely yours in our community.
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/profilescreenCloudfunc.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa9.png]]  
 
 Much like our profile image upload function, this cloud function plays a vital role in enhancing user profiles by efficiently handling the input of user information and securely storing it in our database.
 
 
 #### University Screen:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/uniscreen.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa10.png]]  
 
 When a user is exploring universities from our home page and they select one of them to view more information about that university, this is the page they land on. A user can follow that university and also view all housing and food options along with what the student life is like and advices from previous students.
 
 
 #### Home Screen:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/homescreen.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa11.png]]  
 
 - ##### Cloud Function:
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/homescreenCloudfunc.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa12.png]]  
 
 
 Our home screen is where users can explore universities that we cover and just giving them a little insight. This cloud function is what enables users to be able to search universities and those are pulled from our database. 
@@ -332,6 +332,16 @@ Our home screen is where users can explore universities that we cover and just g
 
 
 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa13.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa14.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa15.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa16.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa17.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa18.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa19.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa20.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa21.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa22.png]]  
 
 
 
