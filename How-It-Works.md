@@ -165,13 +165,19 @@ classDiagram
 
 ## Behind Our App
 1. [Loading Screen](#loading-screen)
-2. [Login Screen](#login-screen)
-3. [Sign Up Screen](#sign-up-screen)
+2. [Sign Up Screen](#sign-up-screen)
+3. [Login Screen](#login-screen)
 4. [Profile Screen](#profile-screen)
-5. [University Screen](#university-screen)
-6. [Info Screen](#info-screen)
-7. [Advice Screen](#advice-screen)
-8. [Home Screen](#home-screen)
+5. [Home Screen](#home-screen)
+6. [University Screen](#university-screen)
+7. [Info Screen](#info-screen)
+8. [Advice Screen](#advice-screen)
+9. [Profile Screen]()
+10. [Chat Screen]()
+11. [Chat Inbox Screen]()
+12. [Profile Settings Screen]()
+13. [Followed Universities Screen]()
+
 
 
 
@@ -201,8 +207,6 @@ Exclusively tailored for use in the home screen environment, providing streamlin
 
 **Cloud Function:**
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa2.png]]  
-
 **Integration of Cloud Function in Loading Screen:**
 
 One of the key functionalities embedded within our loading screen is the strategic integration of a cloud function block. This block serves a sole purpose in preparing essential data for the home screen. The cloud function, placed within the loading screen, is specifically designed to free up crucial block space on the home screen. By executing tasks related to data management and optimization during the loading phase, it ensures that the home screen operates with streamlined efficiency.
@@ -213,6 +217,30 @@ The cloud function dynamically assembles a list by extracting university names f
 
 
 
+#### Sign Up Screen:
+
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa2.png]]  
+
+**Sign Up Screen Overview:**
+
+The sign up screen functions as the initial point of entry for users to create their accounts. It serves a way to deliver a smooth and secure onboarding experience for our users. In the event of any errors during the sign up process, informative feedback is provided to guide users seamlessly through the registration journey. To fortify account security, the sign up screen may implement Firebase Authentication's email verification process, adding an extra layer of confirmation for user registration. Upon successful creation of a new account, the user will be redirected to the login screen where they can login.
+
+- ##### Cloud Function: 
+
+**Firebase Integrated User Sign-Up Cloud Function:**
+
+Our user sign-up process is powered by a robust cloud function, seamlessly integrating with Firebase Authentication to ensure a secure and user-friendly experience. This cloud function not only capitalizes on Firebase's authentication capabilities but also introduces features to enhance the sign up process.
+
+**Key Features:**
+
+**Firebase Authentication Integration:**
+
+The cloud function seamlessly integrates with Firebase Authentication, utilizing its powerful features to securely handle user sign ups.
+Firebase ensures industry standard security measures during the creation of new user accounts.
+
+**Error Handling:**
+
+In the event of any sign up errors, the cloud function incorporates Firebase's error handling capabilities. This allows for clear and informative error messages to be relayed to the user interface, facilitating a smooth troubleshooting experience.
 
 
 
@@ -258,41 +286,11 @@ In cases where users forget their passwords, the cloud function seamlessly trigg
 
 
 
-
-
-#### Sign Up Screen:
-
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa5.png]]  
-
-**Sign Up Screen Overview:**
-
-The sign up screen functions as the initial point of entry for users to create their accounts. It serves a way to deliver a smooth and secure onboarding experience for our users. In the event of any errors during the sign up process, informative feedback is provided to guide users seamlessly through the registration journey. To fortify account security, the sign up screen may implement Firebase Authentication's email verification process, adding an extra layer of confirmation for user registration. Upon successful creation of a new account, the user will be redirected to the login screen where they can login.
-
-- ##### Cloud Function:
-
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa6.png]]  
-
-
-**Firebase Integrated User Sign-Up Cloud Function:**
-
-Our user sign-up process is powered by a robust cloud function, seamlessly integrating with Firebase Authentication to ensure a secure and user-friendly experience. This cloud function not only capitalizes on Firebase's authentication capabilities but also introduces features to enhance the sign up process.
-
-**Key Features:**
-
-**Firebase Authentication Integration:**
-
-The cloud function seamlessly integrates with Firebase Authentication, utilizing its powerful features to securely handle user sign ups.
-Firebase ensures industry standard security measures during the creation of new user accounts.
-
-**Error Handling:**
-
-In the event of any sign up errors, the cloud function incorporates Firebase's error handling capabilities. This allows for clear and informative error messages to be relayed to the user interface, facilitating a smooth troubleshooting experience.
-
-
-
-
 #### Profile Screen:
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa5.png]] 
 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa6.png]] 
+ 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa7.png]]  
 
 **Profile Screen Overview:**
