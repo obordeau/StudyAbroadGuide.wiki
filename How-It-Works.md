@@ -187,34 +187,7 @@ classDiagram
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa1.png]] 
 
-**Loading Screen Overview:**
-
-Our loading screen is intentionally designed to be simple and user-friendly, focusing on a clean layout and efficient functionality. The primary goal is to enhance the user experience during the initial loading phase.
-
-**Key Components:**
-
-- **Top Right Block:**
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This block is crucial for initiating the image loading process, ensuring a visually engaging experience for users.
-Specifically designed to sustain the loading screen for a minimum of three seconds, creating a seamless transition to the main content.
-
-- **Cloud Function Integration:**
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implemented to optimize block space on the home screen, enhancing overall performance.
-Exclusively tailored for use in the home screen environment, providing streamlined cloud-related functionalities.
-
-
-
-**Cloud Function:**
-
-**Integration of Cloud Function in Loading Screen:**
-
-One of the key functionalities embedded within our loading screen is the strategic integration of a cloud function block. This block serves a sole purpose in preparing essential data for the home screen. The cloud function, placed within the loading screen, is specifically designed to free up crucial block space on the home screen. By executing tasks related to data management and optimization during the loading phase, it ensures that the home screen operates with streamlined efficiency.
-
-**Dynamic University List:**
-
-The cloud function dynamically assembles a list by extracting university names from the database. This list becomes a dynamic and up-to-date repository of universities associated with our institution. The utilization of the cloud function ensures that the home screen is equipped with the latest and most accurate data, fostering a dynamic and responsive user experience.
-
+In the supporting blocks of the loading screen, the filter lists function is designed for later use on the home screen. This function creates four lists: one comprising all the names of the universities we cover, another listing universities with great food, a third for those with great student life, and a fourth for those with great housing. The names of all the universities are stored in the database under the 'universityData' key. Within this key, indexes are used to organize the university names along with information about the best aspects of each. The function begins by initializing a count variable to zero, which will be used to iterate through each index under 'universityData.' It checks for both a university name and a non-null value, subsequently examining the best aspects associated with each university. The identified names are then placed into their respective lists. Additionally, the function stores all the names in a separate list, regardless of specific criteria.
 
 
 #### Sign Up Screen:
