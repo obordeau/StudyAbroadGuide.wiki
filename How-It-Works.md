@@ -188,6 +188,7 @@ classDiagram
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa1.png]] 
 
 **Filter Lists Cloud Function:**
+
 In the supporting blocks of the loading screen, the filter lists function is designed for later use on the home screen. This function creates four lists: one comprising all the names of the universities we cover, another listing universities with great food, a third for those with great student life, and a fourth for those with great housing. The names of all the universities are stored in the database under the 'universityData' key. Within this key, indexes are used to organize the university names along with information about the best aspects of each. The function begins by initializing a count variable to zero, which will be used to iterate through each index under 'universityData.' It checks for both a university name and a non-null value, subsequently examining the best aspects associated with each university. The identified names are then placed into their respective lists. Additionally, the function stores all the names in a separate list, regardless of specific criteria.
 
 
