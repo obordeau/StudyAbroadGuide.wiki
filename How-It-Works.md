@@ -191,7 +191,7 @@ classDiagram
 
 In the supporting blocks of the loading screen, the filter lists function is designed for later use on the home screen. This function creates four lists: one comprising all the names of the universities we cover, another listing universities with great food, a third for those with great student life, and a fourth for those with great housing. The names of all the universities are stored in the database under the 'universityData' key. Within this key, indexes are used to organize the university names along with information about the best aspects of each. The function begins by initializing a count variable to zero, which will be used to iterate through each index under 'universityData.' It checks for both a university name and a non-null value, subsequently examining the best aspects associated with each university. The identified names are then placed into their respective lists. Additionally, the function stores all the names in a separate list, regardless of specific criteria.
 
-[back](#behind-our-app)
+[back to contents](#behind-our-app)
 
 #### Sign Up Screen:
 
@@ -202,7 +202,7 @@ In the supporting blocks of the loading screen, the filter lists function is des
 Our user sign-up process is powered by a robust cloud function, the sign-up function, seamlessly integrating with Firebase Authentication to ensure a secure and user-friendly experience. This function is triggered when the sign-up button is clicked. It first checks if the password matches the confirm password to prevent user input errors. If the user successfully signs up through Firebase Authentication, their information is securely stored in our database, and they receive a "Please check your email to complete signing up" message. However, if Firebase Authentication detects errors, the system displays relevant error messages to guide the user.
 
 
-[back](#behind-our-app)
+[back to contents](#behind-our-app)
 
 
 #### Login Screen:
