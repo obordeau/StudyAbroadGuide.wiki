@@ -196,28 +196,9 @@ In the supporting blocks of the loading screen, the filter lists function is des
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa2.png]]  
 
-**Sign Up Screen Overview:**
-
-The sign up screen functions as the initial point of entry for users to create their accounts. It serves a way to deliver a smooth and secure onboarding experience for our users. In the event of any errors during the sign up process, informative feedback is provided to guide users seamlessly through the registration journey. To fortify account security, the sign up screen may implement Firebase Authentication's email verification process, adding an extra layer of confirmation for user registration. Upon successful creation of a new account, the user will be redirected to the login screen where they can login.
-
-- ##### Cloud Function: 
-
 **Firebase Integrated User Sign-Up Cloud Function:**
 
-Our user sign-up process is powered by a robust cloud function, seamlessly integrating with Firebase Authentication to ensure a secure and user-friendly experience. This cloud function not only capitalizes on Firebase's authentication capabilities but also introduces features to enhance the sign up process.
-
-**Key Features:**
-
-**Firebase Authentication Integration:**
-
-The cloud function seamlessly integrates with Firebase Authentication, utilizing its powerful features to securely handle user sign ups.
-Firebase ensures industry standard security measures during the creation of new user accounts.
-
-**Error Handling:**
-
-In the event of any sign up errors, the cloud function incorporates Firebase's error handling capabilities. This allows for clear and informative error messages to be relayed to the user interface, facilitating a smooth troubleshooting experience.
-
-
+Our user sign-up process is powered by a robust cloud function, the sign-up function, seamlessly integrating with Firebase Authentication to ensure a secure and user-friendly experience. This function is triggered when the sign-up button is clicked. It first checks if the password matches the confirm password to prevent user input errors. If the user successfully signs up through Firebase Authentication, their information is securely stored in our database, and they receive a "Please check your email to complete signing up" message. However, if Firebase Authentication detects errors, the system displays relevant error messages to guide the user.
 
 
 
