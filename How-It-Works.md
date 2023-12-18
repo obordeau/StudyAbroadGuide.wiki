@@ -275,14 +275,40 @@ Our filter search output cloud function enables users to seamlessly search for o
  
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa11.png]]
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa12.png]] 
 
-When a user is exploring universities from our home page and they select one of them to view more information about that university, this is the page they land on. A user can follow that university and also view all housing and food options along with what the student life is like and advices from previous students.
+
+[back to contents](#behind-our-app)
+
+
+
+-------------
+
 
 #### Info Screen
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa13.png]]  
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa14.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa14.png]] 
+
+**Add to Full List Advices Cloud Function:**
+
+The ``addToFulllistAdvices`` cloud function seamlessly retrieves all advices by their respective label name from our database for user display. It utilizes the index of the university, accessing our 'universityData' key at the specified label name to gather all advices stored there. The function stores this information in the ``fulllistAdvices`` list. If there's no information available, the list remains empty. Subsequently, the function uses this list to extract pieces of information, creating a list of objects with the advice details.
+
+
+**Add Advice Cloud Function:**
+
+The add advice cloud function allows user to add their own advices and those advices will be stor
+
+
+
+
+
+[back to contents](#behind-our-app)
+
+
+
+-------------
+
+
 
 #### Advice Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa15.png]]  
