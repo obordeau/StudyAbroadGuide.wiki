@@ -209,37 +209,15 @@ Our user sign-up process is powered by a robust cloud function, the sign-up func
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa3.png]]  
 
-**Login Screen Overview:**
-
-The login screen serves as the gateway for users to access their accounts, representing a critical interface that balances security and user-friendliness. It is meticulously designed to ensure a seamless and secure login experience for our users. In the event of forgotten passwords, the login screen provides a secure and user-friendly mechanism for password recovery or reset. This typically involves email verification to ensure account ownership. Once a user successfully logins into their account, our application stores that email and user ID into our session variables that we can use later on. If the user is a first time user then they will be redirected to their profile screen where they can add their information, if not they're not a first time user then they will be redirected to the home screen.
-
-
-- ##### Cloud Function:
+**Firebase Integrated User Sign-In Cloud Function:**
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa4.png]]  
 
-**Login Screen Cloud Function:**
+Our user sign-in process relies on a robust cloud function, the sign-in function, seamlessly integrated with Firebase Authentication to ensure a secure and user-friendly experience. This function activates upon clicking the sign-in button.The first step involves error checking, with relevant error messages displayed if any issues are detected. Following that, the system verifies whether the user has confirmed their email through the sent verification email. If not, a "Please verify your email" message is displayed. Another check involves the "Remember Me" switch; if selected, the user's information is stored. Subsequent logins then populate the fields automatically, streamlining the login process. Upon a successful login, our app session email variable and user ID variable store the user's email and ID, crucial variables used throughout the app. Using this user ID, the final check determines the user's existence. If they exist, the user is navigated to the home page; otherwise, they are directed to the profile page to add necessary information. 
 
-Our user login functionality is seamlessly powered by Firebase Authentication, streamlining the login process and ensuring robust security measures. The cloud function associated with user login not only leverages Firebase's authentication capabilities but also incorporates additional features to enhance user experience.
 
-Key Features:
 
-**Firebase Authentication Integration:**
 
-The cloud function seamlessly integrates with Firebase Authentication, leveraging its powerful capabilities for secure user authentication.
-Firebase handles the majority of the authentication process, ensuring industry-standard security protocols are in place.
-
-**Error Handling:**
-
-In the event of any login errors, Firebase's error-catching mechanism is utilized within the cloud function. Detailed error messages can be relayed to the user interface, providing meaningful feedback for troubleshooting.
-
-**Remember Me Switch:**
-
-To enhance user convenience, a "Remember Me" switch is incorporated into the login interface. When activated, this feature allows users to remain logged in across sessions, eliminating the need for frequent manual logins.
-
-**Forgot Password Functionality:**
-
-In cases where users forget their passwords, the cloud function seamlessly triggers Firebase Authentication's reset password functionality. This initiates a secure process where users can reset their passwords through email verification or other secure methods.
 
 
 
