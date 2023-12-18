@@ -230,24 +230,23 @@ Our user sign-in process relies on a robust cloud function, the sign-in function
 #### Profile Screen:
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa5.png]] 
 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa6.png]] 
- 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa7.png]]  
-
-**Profile Screen Overview:**
-
-The profile screen serves as a personalized hub for users to manage and showcase their individual information within our application. This crucial interface empowers users with the ability to both curate and modify details that reflect their identity, fostering a sense of individuality and engagement. Users can seamlessly input and edit various aspects of their profile, including their full name, the university they are attending, details about their academic pursuits such as majors or minors, their place of origin, and any additional personal information they wish to share.
-
-
-- ##### Cloud Functions:
+**Update User Data Cloud Function:**
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa8.png]]
 
-Our profile picture upload function is designed to make it a breeze for users to personalize their profiles. You can easily retake your picture if you change your mind, and if anything goes wrong during the upload, we provide clear messages to guide you. Once you successfully upload your profile picture, it's securely saved in our database. This user-friendly process lets you take your time to get the perfect picture, adding a personal touch to your online presence. It's all about making your profile uniquely yours in our community.
 
- 
+Our update user data cloud function streamlines the process of users updating their profile information seamlessly. This function is triggered by clicking the back or save button. If the save button is clicked, indicating changes to the user's profile information, these alterations are updated in our database. The function is designed to handle the input fields to be updated.
+It begins by checking if the input field is empty. If it is, an error is generated, stating that the field cannot be blank. The ``canMove`` variable is utilized to determine whether to navigate the user to a different page upon a successful update. When the update is successful, the respective field in our database is updated with the new input. 
 
-Much like our profile image upload function, this cloud function plays a vital role in enhancing user profiles by efficiently handling the input of user information and securely storing it in our database.
+
+[back to contents](#behind-our-app)
+
+
+
+-------------
+
+
+
 
 #### Home Screen:
 
