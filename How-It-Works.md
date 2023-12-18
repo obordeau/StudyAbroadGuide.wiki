@@ -183,7 +183,7 @@ classDiagram
 
 
 
-### Loading Screen:
+#### Loading Screen
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa1.png]] 
 
@@ -195,7 +195,7 @@ In the supporting blocks of the loading screen, the filter lists function is des
 
 -------------------------
 
-#### Sign Up Screen:
+#### Sign Up Screen
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa2.png]]  
 
@@ -208,7 +208,7 @@ Our user sign-up process is powered by a robust cloud function, the sign-up func
 
 ---------------------
 
-#### Login Screen:
+#### Login Screen
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa3.png]]  
 ---------------------
@@ -227,7 +227,7 @@ Our user sign-in process relies on a robust cloud function, the sign-in function
 
 
 
-#### Profile Screen:
+#### Profile Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa5.png]] 
 
 **Update User Data Cloud Function:**
@@ -248,16 +248,27 @@ It begins by checking if the input field is empty. If it is, an error is generat
 
 
 
-#### Home Screen:
+#### Home Screen
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa9.png]]
 
+**Filter Search Output Cloud Function:**
+
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa10.png]]  
 
-- ##### Cloud Function: 
+Our filter search output cloud function enables users to seamlessly search for other universities. Triggered by the search button, it sets the user input to our search string variable. Additionally, it initializes our templist variable to an empty list and our count variable to zero. The count variable is pivotal for looping through our ``universitiesData`` key in the database, checking each index key at every name. The function compares the name value to the search string. When a name value contains any part of the search string, that name is added to our templist. Subsequently, the templist is displayed to the user, providing an efficient and user-friendly search experience.
 
 
-Our home screen is where users can explore universities that we cover and just giving them a little insight. This cloud function is what enables users to be able to search universities and those are pulled from our database. 
+
+
+[back to contents](#behind-our-app)
+
+
+
+-------------
+
+
+
 
 
 #### University Screen:
