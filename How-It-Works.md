@@ -291,13 +291,12 @@ Our filter search output cloud function enables users to seamlessly search for o
 
 **Add to Full List Advices Cloud Function:**
 
-The ``addToFulllistAdvices`` cloud function seamlessly retrieves all advices by their respective label name from our database for user display. It utilizes the index of the university, accessing our 'universityData' key at the specified label name to gather all advices stored there. The function stores this information in the ``fulllistAdvices`` list. If there's no information available, the list remains empty. Subsequently, the function uses this list to extract pieces of information, creating a list of objects with the advice details.
+The ``addToFulllistAdvices`` cloud function seamlessly enables users to add advices by their respective label name to our database. It utilizes the university index, accessing our ``universityData`` key at the specified label name to gather stored advices and dumps them into our ``fulllistAdvices`` list. If there's no existing information, the list remains empty. When new user title and description input advice is provided, the function appends this new advice to our ``fulllistAdvices`` list. This updated list can then be used to efficiently update our database later on.
 
 
 **Add Advice Cloud Function:**
 
-The add advice cloud function allows user to add their own advices and those advices will be stor
-
+The ``addAdvice`` cloud function serves as a helper function for the ``addToFulllistAdvices`` cloud function. Its role is to ensure that the title and description for adding a new advice are not empty before invoking the ``addToFulllistAdvices`` cloud function. If either the title or description is empty, the user receives an error. Otherwise, the ``addToFulllistAdvices`` cloud function is called. This function utilizes the new updated full list of advices to efficiently update our database.
 
 
 
