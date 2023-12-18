@@ -192,6 +192,7 @@ classDiagram
 In the supporting blocks of the loading screen, the filter lists function is designed for later use on the home screen. This function creates four lists: one comprising all the names of the universities we cover, another listing universities with great food, a third for those with great student life, and a fourth for those with great housing. The names of all the universities are stored in the database under the ``universityData`` key. Within this key, indexes are used to organize the university names along with information about the best aspects of each. The function begins by initializing a count variable to zero, which will be used to iterate through each index under ``universityData``. It checks for both a university name and a non-null value, subsequently examining the best aspects associated with each university. The identified names are then placed into their respective lists. Additionally, the function stores all the names in a separate list, regardless of specific criteria.
 
 [back to contents](#behind-our-app)
+-------------------------
 
 #### Sign Up Screen:
 
@@ -204,10 +205,12 @@ Our user sign-up process is powered by a robust cloud function, the sign-up func
 
 [back to contents](#behind-our-app)
 
+---------------------
 
 #### Login Screen:
 
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa3.png]]  
+---------------------
 
 **Firebase Integrated User Sign-In Cloud Function:**
 
@@ -215,9 +218,11 @@ Our user sign-up process is powered by a robust cloud function, the sign-up func
 
 Our user sign-in process relies on a robust cloud function, the sign-in function, seamlessly integrated with Firebase Authentication to ensure a secure and user-friendly experience. This function activates upon clicking the sign-in button.The first step involves error checking, with relevant error messages displayed if any issues are detected. Following that, the system verifies whether the user has confirmed their email through the sent verification email. If not, a "Please verify your email" message is displayed. Another check involves the "Remember Me" switch; if selected, the user's information is stored. Subsequent logins then populate the fields automatically, streamlining the login process. Upon a successful login, our app session email variable and user ID variable store the user's email and ID, crucial variables used throughout the app. Using this user ID, the final check determines the user's existence. If they exist, the user is navigated to the home page; otherwise, they are directed to the profile page to add necessary information. 
 
+[back to contents](#behind-our-app)
 
 
 
+-------------
 
 
 
