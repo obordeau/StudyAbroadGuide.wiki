@@ -314,8 +314,7 @@ The ``addAdvice`` cloud function serves as a helper function for the ``addToFull
 
 **Advisor User Id Cloud Function:**
 
-Our ``advisorUserID`` cloud 
-
+The ``advisorUserID`` cloud function is responsible for retrieving the user ID of an advice poster. Triggered when the chat icon button is clicked, it performs a loop through our 'users' key in the database, searching for a match with the user who posted the advice. Once found, it returns the index at which the user is located. This index is then utilized in our chat screen for the chat feature, facilitating efficient communication.
 
 
 
