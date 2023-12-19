@@ -332,7 +332,17 @@ The ``advisorUserID`` cloud function is responsible for retrieving the user ID o
 
 
 #### Profile Info Screen
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa16.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa16.png]]
+
+
+[back to contents](#behind-our-app)
+
+
+
+-------------
+
+
+  
 #### Chat Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa17.png]]  
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa18.png]]  
