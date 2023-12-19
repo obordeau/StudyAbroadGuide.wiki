@@ -310,7 +310,28 @@ The ``addAdvice`` cloud function serves as a helper function for the ``addToFull
 
 
 #### Advice Screen
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa15.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa15.png]]
+
+**Advisor User Id Cloud Function:**
+
+Our ``advisorUserID`` cloud 
+
+
+
+
+
+
+
+
+
+[back to contents](#behind-our-app)
+
+
+
+-------------
+
+
+
 #### Profile Info Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa16.png]]  
 #### Chat Screen
