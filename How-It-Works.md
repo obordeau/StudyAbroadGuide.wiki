@@ -349,19 +349,14 @@ The ``advisorUserID`` cloud function is responsible for retrieving the user ID o
 
 **Filter User Search List Cloud Function:**
 
-Your description is clear and provides a good understanding of the `filterUserSearchList` cloud function. For improved readability, consider breaking it into more concise sentences. Here's a suggested revision:
-
-**filterUserSearchList Cloud Function:**
-
 The ``filterUserSearchList`` cloud function manages the search for users in the chat. Triggered by the chat's search button, it initializes two empty lists: the matching users list to store users that match the search input, and the matching user index list to store their respective indices.
 It also initializes the ``user_name_searched`` variable to store the user's search input and sets the ``count_for_chat_search`` variable to one for looping through the database during the search. If the user's input isn't empty, the function iterates through the 'users' key in our database using the ``count_for_chat_search`` variable as the index until there's nothing left to loop through. At each iteration, the function checks if the name being searched contains any part of the full name at the current index. If a match is found, the name is appended to the matching users list, and the index is appended to the matching user index list. This information can then be displayed to the user, providing an efficient search functionality for chat interactions.
 
 
-**Find User Id Cloud Function:**
-
-
 
 **Sort Active Chats List:**
+
+The sortActiveChatList cloud function retrieves the names of users with who a user is currently chatting. It begins by initializing two empty lists: an active ID list and an active chat names list. The function then loops through the user's chats, appending the index to the active ID list. It uses this index to access the user on the other end in our 'users' key and appends the full name to the active chat names list. This active name list is then displayed to the user, providing a view of those they are currently chatting with. The active ID list is crucial for seamless connections, determining when to connect the user with those they are already chatting with. 
 
 
 
