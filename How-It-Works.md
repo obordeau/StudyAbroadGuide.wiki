@@ -405,6 +405,10 @@ The refresh messages cloud function ensures that the user's displayed messages a
 #### Followed Universities Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa22.png]]
 
+**Update Followed List Cloud Function:**
+
+The update followed cloud function plays a vital role in seamlessly managing a user's following list for the universities they choose to follow. This function is triggered each time a user decides to follow a new university. The process begins by initializing a temporary followed list, which involves accessing and copying the user's existing followed list from our database. This ensures that the function operates with the most current information. Subsequently, the copied list is utilized to provide the user with an updated and accurate display of their following list.
+
 
 [back to contents](#behind-our-app)
 
