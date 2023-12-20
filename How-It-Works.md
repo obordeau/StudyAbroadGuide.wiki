@@ -372,11 +372,45 @@ The sortActiveChatList cloud function retrieves the names of users with who a us
   
 #### Chat Inbox Screen
 [[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa19.png]]  
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa20.png]] 
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa20.png]]
+
+**Send Message Cloud Function:**
+
+The ``sendmessage`` cloud function facilitates users in sending messages to each other. When a user sends a message, this function is invoked. In our database, under the ``chats`` key, within the ``chatroom`` key, and under the ``roomkey`` key, is the user receiving the message, the last message sent is stored in the ``lastmessage`` key. The message content and sender details are saved under the ``messages`` key, specifically in the ``content`` and ``sentBy`` keys. Additionally, for both the user sending the message and the user receiving it, the index under their ``chats`` within the ``users`` key is set to one as the recent messages. The ``refresh messages function is then called.
+
+**Refresh Messages Cloud Function:**
+
+The refresh messages cloud function ensures that the user's displayed messages are up to date and is triggered when a new message is sent or received. It begins by initializing two empty lists: a chat list and a messages list. The function then loops through the ``chats`` key at the ``chatroom`` and ``roomkey``, using the user room key to access their messages. It appends the content of the messages and the sender information into the messages list. For the chat list, only the sender information is appended.These two lists are instrumental in creating the chat inbox UI, displaying both the senders and the messages themselves. This systematic approach guarantees an accurate and updated representation of the user's chat interactions.
+
+
+
+
+[back to contents](#behind-our-app)
+
+
+
+-------------
+
+
+ 
 #### Profile Settings Screen 
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa21.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa21.png]]
+
+
+[back to contents](#behind-our-app)
+
+
+
+-------------  
 #### Followed Universities Screen
-[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa22.png]]  
+[[https://github.com/obordeau/StudyAbroadGuide/blob/main/src/wikiassets/sa22.png]]
+
+
+[back to contents](#behind-our-app)
+
+
+
+-------------  
 
 
 
